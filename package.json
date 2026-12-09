@@ -1,0 +1,37 @@
+{
+  "name": "@gramatr/opencode-plugin",
+  "version": "0.45.17",
+  "description": "grāmatr lifecycle plugin for OpenCode V2 (@opencode/cli) — self-registers the gramatr MCP connector, injects route_request/session continuity via prompt mutation, enforces git-gate via permission hooks. src/index.v1.ts is the retired OpenCode V1 (opencode-ai) implementation, kept for reference.",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gramatr/opencode-plugin.git"
+  },
+  "homepage": "https://github.com/gramatr/opencode-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/gramatr/opencode-plugin/issues"
+  },
+  "keywords": [
+    "opencode",
+    "mcp",
+    "intelligence",
+    "routing",
+    "context",
+    "gramatr"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ]
+}
